@@ -1,0 +1,16 @@
+{
+    "1": {
+        "title": "Welcome to your Todo List!",
+        "description": "Add your own tasks using the form above",
+        "completed": true,
+        "priority": "medium",
+        "created_at": "2026-02-27"
+    },
+    "2": {
+        "title": "today",
+        "description": "complete project",
+        "completed": true,
+        "priority": "high",
+        "created_at": "2026-02-27"
+    }
+}
